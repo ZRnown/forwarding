@@ -1,0 +1,33 @@
+# 监控脚本配置文件
+
+# QQ 机器人配置 (OneBot 标准)
+qq_bot:
+  # OneBot HTTP API 地址
+  http_url: "http://107.172.1.7:1997"
+  # 访问令牌
+  access_token: "1234567891234"
+  # 目标群号列表
+  target_groups:
+    - 1076302895
+
+# Twitter 监控配置
+twitter:
+  api_key: "new1_421640517de34a2c81f42bfcbff46bbb"
+  # 要监控的用户列表
+  monitor_users:
+    - "elonmusk"
+    - "caboringdao"
+  # 轮询间隔 (秒)
+  poll_interval: 300
+
+# Bybit 监控配置
+bybit:
+  # 最小年化收益率 (%)
+  min_apy: 100.0
+  # 最大倒计时天数
+  max_countdown_days: 60.0
+  # 轮询间隔 (秒)
+  poll_interval: 60
+
+# 日志级别
+log_level: "INFO"
