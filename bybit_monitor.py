@@ -69,10 +69,14 @@ class BybitMonitor:
                 session = await self._get_session()
                 headers = {
                     "content-type": "application/json",
+                    "accept": "*/*",
                     "origin": "https://www.bybit.global",
                     "referer": "https://www.bybit.global/zh-MY/earn/easy-earn",
                     "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
-                    "accept": "*/*",
+                    "platform": "pc",
+                    "lang": "zh-MY",
+                    "guid": "f0cd6536-4332-8cb0-2e6e-2214f4f4b547",
+                    "cookie": "_by_l_g_d=f0cd6536-4332-8cb0-2e6e-2214f4f4b547; deviceId=8240db05-bf45-8ee6-1bb8-151cb6f12b62",
                 }
                 payload = {
                     "version": 1,

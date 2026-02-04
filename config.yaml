@@ -3,7 +3,7 @@
 # QQ 机器人配置 (OneBot 标准)
 qq_bot:
   # OneBot HTTP API 地址
-  http_url: "http://107.172.1.7:1997"
+  http_url: "http://38.174.218.96:1999"
   # 访问令牌
   access_token: "1234567891234"
   # 目标群号列表
